@@ -1,0 +1,14 @@
+@media (max-width: 768px) {
+  .hero {
+    height: auto;
+  }
+
+  .artista, .estadio {
+    position: static;
+    width: 100%;
+  }
+
+  .ingressos {
+    grid-template-columns: 1fr;
+  }
+}
